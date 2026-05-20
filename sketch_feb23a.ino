@@ -15,7 +15,7 @@ Adafruit_ADXL345_Unified accel = Adafruit_ADXL345_Unified(12345);
 bool accelAvailable = false;  // ✅ NEW FLAG
 
 // Emergency Contact
-#define PHONE_NUMBER "+917020216776"
+#define PHONE_NUMBER "+91XXXXXX"
 
 // Button Setup
 #define BUTTON_PIN 4
